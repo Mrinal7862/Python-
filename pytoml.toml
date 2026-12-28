@@ -1,0 +1,18 @@
+# tom obvious, minimal language
+#Config file
+name = "My project"
+version = "1.0.0"
+website = "https://example.com"
+
+[items]
+
+numbers = [1, 2, 3]
+letters = ['a', 'b', 'c']
+
+[items.details]
+updated = true
+author = "Mrinal Devnath"
+
+[database]
+type = "sqlite"
+10 = "data.db"
